@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root{--display:'Space Grotesk',Inter,system-ui,sans-serif;color-scheme:light}
+:root.dark{color-scheme:dark}
+body{font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
+*{min-width:0}
+.noscroll{scrollbar-width:none}.noscroll::-webkit-scrollbar{display:none}
+.letter{scroll-margin-top:calc(var(--hh,180px) + 4px)}
+.clamp{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.flip-scene{perspective:1600px}
+.flip-card{transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.flip-card.is-flipped{transform:rotateY(180deg)}
+.flip-face{backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flip-back{transform:rotateY(180deg)}
+@media (prefers-reduced-motion:reduce){.flip-card{transition:none}}
+@layer components{
+ .btn{@apply inline-flex h-12 items-center justify-center gap-1.5 rounded-2xl bg-white px-4 text-sm font-semibold text-stone-700 shadow-sm ring-1 ring-stone-200 transition hover:bg-stone-50 disabled:opacity-40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-500 dark:bg-stone-800 dark:text-stone-200 dark:ring-stone-700}
+}
